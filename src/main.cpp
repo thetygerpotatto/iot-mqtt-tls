@@ -71,7 +71,7 @@ void setup() {
   String firmwareVersion = getFirmwareVersion();
   Serial.println("\n");
   Serial.println("========================================");
-  Serial.println("  IoT MQTT TLS Device - LastDance OTA (demo)");
+  Serial.println("  IoT MQTT TLS Device - LastDance OTA (video final)");
   Serial.print("  Firmware Version: ");
   Serial.println(firmwareVersion);
   Serial.println("========================================");
